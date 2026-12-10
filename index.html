@@ -14,6 +14,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -58,7 +59,7 @@
     <!-- HERO SECTION (DARK EMERALD LUXURY) -->
     <section class="hero" id="haut">
       <div class="container hero-grid">
-        <div class="hero-intro">
+        <div class="hero-intro" data-aos="fade-up">
           <div class="hero-kicker">
             <span class="kicker-stars" aria-hidden="true">★★★★★</span>
             <span>4,9/5 • Programme 30 Jours • PDF Mobile</span>
@@ -74,7 +75,7 @@
         </div>
 
         <!-- PRODUCT SHOWCASE (Visible immediately on mobile & right column on desktop) -->
-        <div class="hero-visual">
+        <div class="hero-visual" data-aos="zoom-in" data-aos-delay="120">
           <div class="visual-card">
             <div class="visual-stage">
               <span class="floating-badge">
@@ -107,7 +108,7 @@
         </div>
 
         <!-- OFFER CARD & BENEFITS -->
-        <div class="hero-offer-wrap">
+        <div class="hero-offer-wrap" data-aos="fade-up" data-aos-delay="180">
           <ul class="hero-highlights" aria-label="Points clés du programme">
             <li><span class="hi-check" aria-hidden="true">✓</span><span><strong>25 recettes africaines allégées</strong> (tilapia, yassa, gombo, ndolé…)</span></li>
             <li><span class="hi-check" aria-hidden="true">✓</span><span><strong>7 infusions naturelles</strong> du marché pour dégonfler le ventre</span></li>
@@ -148,7 +149,7 @@
 
     <!-- KEY METRICS STRIP -->
     <section class="metrics-band" aria-label="Chiffres clés du programme">
-      <div class="container metrics-grid">
+      <div class="container metrics-grid" data-aos="fade-up">
         <div class="metric-item">
           <strong>25</strong>
           <span>Recettes africaines allégées</span>
@@ -180,29 +181,29 @@
         </div>
 
         <div class="pain-grid">
-          <article class="pain-card reveal">
+          <article class="pain-card" data-aos="fade-up" data-aos-delay="0">
             <span class="pain-icon" aria-hidden="true">✕</span>
             <h3>Rentrer le ventre sur les photos</h3>
             <p>Choisir des vêtements amples pour cacher la taille et voir la robe ou le pantalon préféré ne plus fermer.</p>
           </article>
-          <article class="pain-card reveal">
+          <article class="pain-card" data-aos="fade-up" data-aos-delay="80">
             <span class="pain-icon" aria-hidden="true">✕</span>
             <h3>Le ventre gonflé dès 18 heures</h3>
             <p>Le matin il semble presque plat, mais le soir il devient lourd et tendu — même quand vous avez peu mangé.</p>
           </article>
-          <article class="pain-card reveal">
+          <article class="pain-card" data-aos="fade-up" data-aos-delay="160">
             <span class="pain-icon" aria-hidden="true">✕</span>
             <h3>Saumon &amp; quinoa hors de prix</h3>
             <p>Des aliments introuvables et fades qui ne rassasient pas, créent de la frustration et font craquer dès le week-end.</p>
           </article>
-          <article class="pain-card reveal">
+          <article class="pain-card" data-aos="fade-up" data-aos-delay="240">
             <span class="pain-icon" aria-hidden="true">✕</span>
             <h3>La culpabilité face à nos plats</h3>
             <p>On vous a fait croire qu'il faut bannir l'attiéké, le riz ou le plantain — alors que le vrai problème est ailleurs.</p>
           </article>
         </div>
 
-        <div class="truth-banner reveal">
+        <div class="truth-banner" data-aos="fade-up" data-aos-delay="100">
           <div class="truth-badge" aria-hidden="true">LA VÉRITÉ</div>
           <div>
             <strong>Le problème n'a jamais été nos plats africains.</strong>
@@ -215,7 +216,7 @@
     <!-- VISUAL METHOD SHOWCASE -->
     <section class="band band-white" id="methode">
       <div class="container method-grid">
-        <div class="method-media reveal">
+        <div class="method-media" data-aos="fade-right">
           <img
             src="assets/cover-bg.jpg"
             alt="Assiette africaine équilibrée : tilapia braisé, légumes verts, plantain mesuré, salade avocat-tomate et infusion de bissap naturel"
@@ -230,7 +231,7 @@
           </div>
         </div>
 
-        <div class="method-content">
+        <div class="method-content" data-aos="fade-left" data-aos-delay="100">
           <span class="section-eyebrow">La Méthode AfroSaine</span>
           <h2>L'Assiette Africaine 50 / 25 / 25 : mangez à votre faim sans balance</h2>
           <p class="section-sub">
@@ -285,7 +286,7 @@
         </div>
 
         <div class="chapter-grid">
-          <article class="chapter-card reveal">
+          <article class="chapter-card" data-aos="fade-up" data-aos-delay="0">
             <div class="chapter-head">
               <span class="chapter-tag">Chapitre 1</span>
               <span class="chapter-num">01</span>
@@ -293,7 +294,7 @@
             <h3>Les 5 vraies erreurs qui font gonfler le ventre</h3>
             <p>Faites enfin la différence entre ballonnements et graisse abdominale, et stoppez les 5 pièges invisibles du quotidien.</p>
           </article>
-          <article class="chapter-card reveal">
+          <article class="chapter-card" data-aos="fade-up" data-aos-delay="70">
             <div class="chapter-head">
               <span class="chapter-tag">Chapitre 2</span>
               <span class="chapter-num">02</span>
@@ -301,7 +302,7 @@
             <h3>La Méthode de l'Assiette Africaine 50/25/25</h3>
             <p>Dosez vos plats en 5 secondes avec votre main (zéro balance !) + le tableau complet « Remplacer sans se priver ».</p>
           </article>
-          <article class="chapter-card reveal">
+          <article class="chapter-card" data-aos="fade-up" data-aos-delay="140">
             <div class="chapter-head">
               <span class="chapter-tag">Chapitre 3</span>
               <span class="chapter-num">03</span>
@@ -309,7 +310,7 @@
             <h3>25 Recettes Africaines Allégées &amp; Savoureuses</h3>
             <p>Tilapia braisé &amp; attiéké mesuré, poulet yassa allégé, sauce gombo, ndolé léger, kedjenou sans huile, dîners et collations.</p>
           </article>
-          <article class="chapter-card reveal">
+          <article class="chapter-card" data-aos="fade-up" data-aos-delay="0">
             <div class="chapter-head">
               <span class="chapter-tag">Chapitre 4</span>
               <span class="chapter-num">04</span>
@@ -317,7 +318,7 @@
             <h3>7 Infusions &amp; Boissons Naturelles du Marché</h3>
             <p>Gingembre-citron, bissap sans sucre à la menthe, kinkeliba, citronnelle, curcuma… + la routine d'hydratation sur la journée.</p>
           </article>
-          <article class="chapter-card reveal">
+          <article class="chapter-card" data-aos="fade-up" data-aos-delay="70">
             <div class="chapter-head">
               <span class="chapter-tag">Chapitre 5</span>
               <span class="chapter-num">05</span>
@@ -325,7 +326,7 @@
             <h3>Routine Sport Maison : 15 min sans matériel</h3>
             <p>5 exercices ciblés et accessibles à tous (version débutant et avancée) faisables dans votre chambre, sans salle de sport.</p>
           </article>
-          <article class="chapter-card reveal">
+          <article class="chapter-card" data-aos="fade-up" data-aos-delay="140">
             <div class="chapter-head">
               <span class="chapter-tag">Chapitre 6</span>
               <span class="chapter-num">06</span>
@@ -349,14 +350,14 @@
         </div>
 
         <div class="bonus-grid">
-          <article class="bonus-card reveal">
+          <article class="bonus-card" data-aos="fade-up" data-aos-delay="0">
             <span class="bonus-badge">BONUS 1 OFFERT</span>
             <h3>Liste de Courses Économique au Marché Local</h3>
             <p>Classée par rayon (légumes &amp; feuilles, protéines maigres, féculents intelligents, épices &amp; infusions) avec cases à cocher + astuces batch cooking.</p>
             <div class="bonus-value">Valeur <s>2 500 F CFA</s> <span>→ GRATUIT</span></div>
           </article>
 
-          <article class="bonus-card reveal">
+          <article class="bonus-card" data-aos="fade-up" data-aos-delay="120">
             <span class="bonus-badge">BONUS 2 OFFERT</span>
             <h3>Journal de Suivi 30 Jours (Mesures &amp; Habitudes)</h3>
             <p>Notez votre tour de taille, votre poids et votre énergie au Jour 1, Jour 15 et Jour 30, et cochez vos victoires chaque soir.</p>
@@ -365,7 +366,7 @@
         </div>
 
         <!-- VALUE STACK RECAP BOX -->
-        <div class="value-stack reveal">
+        <div class="value-stack" data-aos="zoom-in">
           <div class="value-stack-left">
             <span class="stack-eyebrow">Récapitulatif de votre pack complet</span>
             <h3>Tout ce que vous débloquez en 1 seul paiement</h3>
@@ -404,7 +405,7 @@
     <!-- VIDEO PREVIEW -->
     <section class="band band-soft" id="video-apercu">
       <div class="container video-wrap">
-        <div class="phone-frame reveal">
+        <div class="phone-frame" data-aos="zoom-in">
           <div class="phone-notch" aria-hidden="true"></div>
           <video
             controls
@@ -419,7 +420,7 @@
           </video>
         </div>
 
-        <div class="video-copy">
+        <div class="video-copy" data-aos="fade-up" data-aos-delay="100">
           <span class="section-eyebrow">Découvrez la méthode en 1 minute</span>
           <h2>Gardez le plaisir de manger, retrouvez la légèreté</h2>
           <p class="section-sub">
@@ -447,7 +448,7 @@
         </div>
 
         <div class="fit-grid">
-          <article class="fit-card fit-yes reveal">
+          <article class="fit-card fit-yes" data-aos="fade-up" data-aos-delay="0">
             <h3>✓ Ce guide est fait pour vous si…</h3>
             <ul>
               <li>Vous voulez perdre du ventre tout en continuant à manger nos plats africains.</li>
@@ -457,7 +458,7 @@
             </ul>
           </article>
 
-          <article class="fit-card fit-no reveal">
+          <article class="fit-card fit-no" data-aos="fade-up" data-aos-delay="120">
             <h3>✕ Ce guide n'est PAS pour vous si…</h3>
             <ul>
               <li>Vous cherchez une pilule miracle pour perdre 10 kg en 3 jours sans aucun changement.</li>
@@ -481,7 +482,7 @@
         </div>
 
         <div class="reviews-grid">
-          <article class="review-card reveal">
+          <article class="review-card" data-aos="fade-up" data-aos-delay="0">
             <div>
               <div class="review-top">
                 <div class="review-stars" aria-label="5 étoiles sur 5">★★★★★</div>
@@ -498,7 +499,7 @@
             </div>
           </article>
 
-          <article class="review-card reveal">
+          <article class="review-card" data-aos="fade-up" data-aos-delay="100">
             <div>
               <div class="review-top">
                 <div class="review-stars" aria-label="5 étoiles sur 5">★★★★★</div>
@@ -515,7 +516,7 @@
             </div>
           </article>
 
-          <article class="review-card reveal">
+          <article class="review-card" data-aos="fade-up" data-aos-delay="200">
             <div>
               <div class="review-top">
                 <div class="review-stars" aria-label="5 étoiles sur 5">★★★★★</div>
@@ -544,17 +545,17 @@
         </div>
 
         <div class="steps-grid">
-          <div class="step-card reveal">
+          <div class="step-card" data-aos="fade-up" data-aos-delay="0">
             <span class="step-num">1</span>
             <h3>Cliquez sur « Commander »</h3>
             <p>Entrez votre prénom, votre contact WhatsApp ou Email et choisissez Wave, Orange Money, MTN/Moov ou Carte.</p>
           </div>
-          <div class="step-card reveal">
+          <div class="step-card" data-aos="fade-up" data-aos-delay="100">
             <span class="step-num">2</span>
             <h3>Validez votre règlement</h3>
             <p>Réglez en toute sécurité le montant unique de <strong data-bind="price">3 900 F CFA</strong> (aucun abonnement caché).</p>
           </div>
-          <div class="step-card reveal">
+          <div class="step-card" data-aos="fade-up" data-aos-delay="200">
             <span class="step-num">3</span>
             <h3>Téléchargez votre PDF</h3>
             <p>Recevez immédiatement le guide complet + les 2 bonus sur votre téléphone, lisibles à vie même hors-ligne.</p>
@@ -571,7 +572,7 @@
           <h2 id="faq-heading">Tout ce qu'il faut savoir avant de commander</h2>
         </div>
 
-        <div class="faq-list">
+        <div class="faq-list" data-aos="fade-up">
           <details open>
             <summary>Comment vais-je recevoir mon ebook après le paiement ?</summary>
             <p>Dès que votre paiement est validé, vous recevez immédiatement le lien de téléchargement du fichier PDF complet directement sur votre téléphone (par WhatsApp et/ou Email). Vous pouvez le consulter à vie, même sans connexion Internet.</p>
@@ -603,7 +604,7 @@
     <!-- FINAL CTA -->
     <section class="band band-white">
       <div class="container">
-        <div class="final-cta reveal">
+        <div class="final-cta" data-aos="zoom-in">
           <span class="section-eyebrow">Offre de lancement limitée</span>
           <h2>Ne remettez plus votre bien-être à lundi prochain</h2>
           <p>Téléchargez maintenant le Programme 30 Jours + les 25 recettes africaines allégées + les 7 infusions naturelles + les 2 bonus offerts.</p>
@@ -738,6 +739,7 @@
     </div>
   </dialog>
 
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
   <script src="config.js"></script>
   <script src="app.js"></script>
 </body>

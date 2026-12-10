@@ -1855,24 +1855,4 @@ dialog.checkout-dialog::backdrop {
   flex-shrink: 0;
 }
 
-/* ===== PROGRESSIVE SCROLL REVEAL (MODERN CSS VIEW TIMELINE) ===== */
-@media (prefers-reduced-motion: no-preference) {
-  @supports ((animation-timeline: view()) and (animation-range: entry)) {
-    @keyframes reveal-up {
-      from {
-        opacity: 0;
-        transform: translateY(18px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
 
-    .reveal {
-      animation: reveal-up auto linear backwards;
-      animation-timeline: view();
-      animation-range: entry 0% entry 24%;
-    }
-  }
-}

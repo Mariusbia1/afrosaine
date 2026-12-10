@@ -1,6 +1,17 @@
 (() => {
   const cfg = window.STORE_CONFIG || {};
 
+  // Initialize AOS (Animate On Scroll) while respecting reduced-motion preferences
+  if (window.AOS && typeof window.AOS.init === "function") {
+    window.AOS.init({
+      duration: 650,
+      easing: "ease-out-cubic",
+      once: true,
+      offset: 50,
+      disable: () => window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    });
+  }
+
   // Bind store config values into the DOM
   document.querySelectorAll("[data-bind]").forEach((el) => {
     const key = el.getAttribute("data-bind");
