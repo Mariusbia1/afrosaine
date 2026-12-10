@@ -60,6 +60,10 @@
 
   document.querySelectorAll("[data-open-checkout]").forEach((btn) => {
     btn.addEventListener("click", () => {
+      if (cfg.checkoutUrl && cfg.checkoutUrl.trim() !== "") {
+        window.location.href = cfg.checkoutUrl.trim();
+        return;
+      }
       if (dialog && typeof dialog.showModal === "function") {
         if (errorBox) {
           errorBox.hidden = true;
