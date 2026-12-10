@@ -908,6 +908,12 @@ h2 {
 }
 
 .swap-head,
+.swap-head-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
 .swap-row {
   display: grid;
   grid-template-columns: 1fr 1fr;
@@ -923,6 +929,12 @@ h2 {
   font-size: 0.76rem;
   text-transform: uppercase;
   letter-spacing: 0.04em;
+}
+
+.swap-head-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 
 .swap-row {
@@ -1152,6 +1164,10 @@ h2 {
 }
 
 .stack-micro {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
   font-size: 0.78rem;
   color: #a7f3d0;
   margin-top: 10px;
@@ -1507,14 +1523,20 @@ h2 {
 }
 
 .final-guarantees {
-  margin-top: 18px;
+  margin-top: 20px;
   display: flex;
   flex-wrap: wrap;
   justify-content: center;
-  gap: 14px;
-  font-size: 0.82rem;
+  gap: 12px 20px;
+  font-size: 0.84rem;
   color: #a7f3d0;
   font-weight: 600;
+}
+
+.guarantee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
 }
 
 /* ===== FOOTER ===== */
@@ -1819,10 +1841,18 @@ dialog.checkout-dialog::backdrop {
 }
 
 .form-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
   font-size: 0.76rem;
   color: var(--muted);
   text-align: center;
   margin: 10px 0 0;
+}
+
+.form-note svg {
+  flex-shrink: 0;
 }
 
 /* ===== PROGRESSIVE SCROLL REVEAL (MODERN CSS VIEW TIMELINE) ===== */
