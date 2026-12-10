@@ -196,14 +196,21 @@ a {
   align-items: center;
   justify-content: center;
   gap: 8px;
+  max-width: 100%;
   border: none;
   cursor: pointer;
   font-family: var(--font-display);
   font-weight: 700;
   text-decoration: none;
+  text-align: center;
+  line-height: 1.25;
   border-radius: var(--radius-pill);
   transition: transform 0.15s ease, background-color 0.15s ease, box-shadow 0.15s ease;
-  white-space: nowrap;
+  white-space: normal;
+}
+
+.btn svg {
+  flex-shrink: 0;
 }
 
 .btn:active {
@@ -230,8 +237,15 @@ a {
 }
 
 .btn-lg {
-  padding: 16px 26px;
-  font-size: 1.04rem;
+  padding: 15px 22px;
+  font-size: 0.96rem;
+}
+
+@media (min-width: 480px) {
+  .btn-lg {
+    padding: 16px 26px;
+    font-size: 1.04rem;
+  }
 }
 
 .btn-sm {
