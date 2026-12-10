@@ -403,22 +403,32 @@ h1 {
   backdrop-filter: blur(12px);
   border: 1px solid rgba(255, 255, 255, 0.16);
   border-radius: var(--radius-xl);
-  padding: 10px;
+  padding: 12px;
   box-shadow: 0 24px 56px rgba(0, 0, 0, 0.35);
+}
+
+.visual-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 10px;
 }
 
 .visual-stage {
   position: relative;
   border-radius: 16px;
   overflow: hidden;
-  background: #ece7dc;
+  background: #062114;
   aspect-ratio: 4 / 3;
+  display: grid;
+  place-items: center;
 }
 
 .visual-stage img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   transition: opacity 0.2s ease;
 }
 
@@ -427,36 +437,27 @@ h1 {
 }
 
 .floating-badge {
-  position: absolute;
-  top: 10px;
-  left: 10px;
-  z-index: 2;
   display: inline-flex;
   align-items: center;
   gap: 5px;
   background: rgba(5, 28, 17, 0.88);
-  backdrop-filter: blur(8px);
   color: var(--gold);
   font-size: 0.74rem;
   font-weight: 800;
-  padding: 6px 11px;
+  padding: 5px 11px;
   border-radius: var(--radius-pill);
   border: 1px solid rgba(245, 185, 66, 0.35);
 }
 
 .floating-discount {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  z-index: 2;
   background: var(--crimson);
   color: #ffffff;
   font-family: var(--font-display);
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   font-weight: 800;
   padding: 5px 11px;
   border-radius: var(--radius-pill);
-  box-shadow: 0 6px 14px rgba(220, 38, 38, 0.38);
+  box-shadow: 0 6px 14px rgba(220, 38, 38, 0.35);
 }
 
 .visual-tabs {
