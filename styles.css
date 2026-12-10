@@ -1550,13 +1550,13 @@ h2 {
 }
 
 .footer-inner p {
-  margin: 0 0 6px;
+  margin: 0;
 }
 
-.footer-disclaimer {
+.footer-inner .footer-disclaimer {
   font-size: 0.76rem;
   max-width: 620px;
-  margin-inline: auto;
+  margin: 6px auto 0;
   opacity: 0.85;
 }
 
