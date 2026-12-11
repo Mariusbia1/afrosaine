@@ -1,6 +1,6 @@
 // Configuration rapide de ta page de vente (modifie ces valeurs en 10 secondes)
 window.STORE_CONFIG = {
-  brandName: "Klyra",
+  brandName: "AfroSaine",
   productTitle: "Ventre Plat & Perte de Poids avec Nos Plats Africains",
   price: "3 900 F CFA",
   oldPrice: "10 000 F CFA",
