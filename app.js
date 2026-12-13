@@ -63,7 +63,7 @@
     window.fbq("track", "ViewContent", {
       content_name: cfg.productTitle || "Ventre Plat 30 Jours",
       content_type: "product",
-      value: 3900,
+      value: 2500,
       currency: "XOF"
     });
   }
@@ -73,7 +73,7 @@
       if (typeof window.fbq === "function") {
         window.fbq("track", "InitiateCheckout", {
           content_name: cfg.productTitle || "Ventre Plat 30 Jours",
-          value: 3900,
+          value: 2500,
           currency: "XOF"
         });
       }

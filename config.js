@@ -2,9 +2,9 @@
 window.STORE_CONFIG = {
   brandName: "Klyra",
   productTitle: "Ventre Plat & Perte de Poids avec Nos Plats Africains",
-  price: "3 900 F CFA",
+  price: "2 500 F CFA",
   oldPrice: "10 000 F CFA",
-  discountBadge: "-61 %",
+  discountBadge: "-75 %",
   // Colle ici ton lien de paiement Chariow / Maketou / FedaPay si tu en as un.
   // Si tu le laisses vide "", la commande ouvrira automatiquement WhatsApp avec le récapitulatif du client !
   checkoutUrl: "https://klyra.mymaketou.shop/products/ventre-plat-perte-de-poids-avec-nos-plats-africains-programme-30-jours-2-bonus/checkout",
