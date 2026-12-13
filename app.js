@@ -68,21 +68,6 @@
     });
   }
 
-  // Floating WhatsApp assistance button
-  const waFloat = document.getElementById("whatsapp-float");
-  if (waFloat && cfg.whatsappNumber) {
-    const cleanPhone = String(cfg.whatsappNumber).replace(/\D/g, "");
-    const helpMsg = encodeURIComponent(
-      `Bonjour ${cfg.brandName || "Klyra"} ! J'ai une question avant de commander le guide "${cfg.productTitle || "Ventre Plat 30 Jours"}" (${cfg.price || "3 900 F CFA"}).`
-    );
-    waFloat.setAttribute("href", `https://wa.me/${cleanPhone}?text=${helpMsg}`);
-    waFloat.addEventListener("click", () => {
-      if (typeof window.fbq === "function") {
-        window.fbq("track", "Contact", { content_name: "WhatsApp Assistance" });
-      }
-    });
-  }
-
   document.querySelectorAll("[data-open-checkout]").forEach((btn) => {
     btn.addEventListener("click", () => {
       if (typeof window.fbq === "function") {

@@ -1959,35 +1959,3 @@ dialog.checkout-dialog::backdrop {
 
 
 
-
-/* ===== FLOATING WHATSAPP ASSISTANCE ===== */
-.whatsapp-float {
-  position: fixed;
-  right: 16px;
-  bottom: 86px;
-  z-index: 45;
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  background: #16a34a;
-  color: #ffffff;
-  text-decoration: none;
-  font-weight: 800;
-  font-size: 0.86rem;
-  padding: 11px 16px;
-  border-radius: 999px;
-  box-shadow: 0 10px 26px rgba(22, 163, 74, 0.35);
-  transition: transform 0.15s ease, background-color 0.15s ease;
-}
-
-.whatsapp-float:hover {
-  background: #15803d;
-  transform: translateY(-2px);
-}
-
-@media (min-width: 860px) {
-  .whatsapp-float {
-    bottom: 24px;
-    right: 24px;
-  }
-}
